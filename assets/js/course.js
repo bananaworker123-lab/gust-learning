@@ -6,7 +6,7 @@ const subjectKey = params.get('subject') || 'math';
 const courseId = parseInt(params.get('id'), 10);
 const startVideo = params.get('v') !== null ? parseInt(params.get('v'), 10) : null;
 
-const SUBJECT_FILES = { math: 'data/math.json', biology: 'data/biology.json', physics: 'data/physics.json', 'math-sawon': 'data/math-sawon.json' };
+const SUBJECT_FILES = { math: 'data/math.json', biology: 'data/biology.json', physics: 'data/physics.json' };
 
 let courseData = null;
 let currentLessonIdx = 0;
