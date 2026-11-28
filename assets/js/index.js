@@ -107,9 +107,10 @@ function getCourseIcon(title) {
 }
 
 const subjects = [
-  { key: 'math',    file: 'data/math.json' },
-  { key: 'biology', file: 'data/biology.json' },
-  { key: 'physics', file: 'data/physics.json' },
+  { key: 'math',       file: 'data/math.json' },
+  { key: 'biology',    file: 'data/biology.json' },
+  { key: 'physics',    file: 'data/physics.json' },
+  { key: 'math-sawon', file: 'data/math-sawon.json' },
 ];
 
 let currentSubject = null;
